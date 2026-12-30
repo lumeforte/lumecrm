@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Identidade Lume Forte: luz (âmbar) sobre um verde-petróleo profundo */
+@theme inline {
+  --color-lume-50: #fff8e6;
+  --color-lume-100: #ffecb8;
+  --color-lume-400: #f7b733;
+  --color-lume-500: #ee9d0b;
+  --color-lume-600: #c87d05;
+  --color-forte-50: #eef6f5;
+  --color-forte-100: #d3e8e5;
+  --color-forte-600: #1d6b64;
+  --color-forte-700: #15534e;
+  --color-forte-900: #0b2e2b;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: #f6f7f7;
+  color: #10201f;
+}
